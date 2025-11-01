@@ -1,0 +1,167 @@
+body{
+    font-family: 'Inter ''Times New Roman', Times, serif;
+}
+.div1 {
+    display:flex;
+    justify-content: center;
+    background-color: #F5F5F5;
+    padding: 30px;
+    margin: 60px;
+    width: 800px;
+    border-radius: 10px;
+}
+.pd1{
+color: #545BE8;
+
+}
+.btn1{
+    background-color: #545BE8;
+    color: rgb(251, 253, 253);
+    border: none;
+    border-radius:5px ;
+    padding: 5px;
+}
+.btn1:hover{
+    background-color: #3039e5;
+}
+.btn2{
+    background-color: #f7f7f7;
+    color: rgb(0, 10, 10);
+    border: none;
+    border-radius:5px ;
+    padding: 5px;
+}
+
+.btn2:hover{
+    background-color: #f3e98d;
+}
+.div2{
+     display:flex;
+    justify-content: center;
+    
+    background-color: #ffffff;
+    padding: 30px;
+    margin: 60px;
+    width: 800px;
+    border-radius: 10px;
+    gap: 10px;
+}
+.di2{
+ color: #ffffff;
+    background-color: #545BE8;
+   border-radius: 10px;
+   padding: 5px;
+   
+}
+.im{
+    width: 21px;
+}
+
+.div3{
+     display:flex;
+    justify-content: center;
+    
+    background:linear-gradient(#545BE8,#272DB0);
+    padding: 30px;
+    margin: 60px;
+    width: 800px;
+    border-radius: 10px;
+    gap: 10px;
+}
+.review{
+    display: flex;
+    gap: 20px;
+}
+
+
+* {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-wrap: break-word; 
+}
+
+.div1, .div2, .div3 {
+  max-width: 1000px;   
+  width: 90%;           
+  margin: 40px auto;    
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 6px 20px 
+ #878df3;
+
+}
+
+.div1:hover {
+  
+  box-shadow: 0 6px 20px 
+ #6f76f4;
+transform: translateY(-5px);
+}
+
+.div2:hover {
+  
+  box-shadow: 0 6px 20px 
+ #6f76f4;
+transform: translateY(-5px);
+}
+
+.div3:hover {
+  
+  box-shadow: 0 6px 20px 
+ #6f76f4;
+transform: translateY(-5px);
+}
+
+
+p, h1, h2, h3 {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 992px) {
+    .div1, .div2, .div3 {
+        width: 90%;
+        flex-wrap: wrap;
+        margin: 30px auto;
+        text-align: center;
+    }
+
+    .div2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .di2 {
+        width: 80%;
+        margin-bottom: 15px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    .div1, .div2, .div3 {
+        flex-direction: column;
+        width: 95%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    .review {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn1, .btn2 {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
